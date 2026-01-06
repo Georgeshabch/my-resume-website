@@ -46,9 +46,9 @@ export const SKILLS_CATEGORY = [
         skills: [
             { name: "Node.js", level: 95, color: "bg-green-500" },
             { name: "Express.js", level: 80, color: "bg-gray-700" },
+            { name: "Electron JS", level: 90, color: "bg-orange-500" },
             { name: "JAVA", level: 80, color: "bg-yellow-500" },
-            { name: "C#", level: 70, color: "bg-pink-600" },
-            { name: "REST APIs", level: 90, color: "bg-orange-500" }
+            { name: "C#", level: 70, color: "bg-pink-600" }
         ],
     },
     {
@@ -57,9 +57,9 @@ export const SKILLS_CATEGORY = [
         description: "Manging and optimizing data storage",
         skills: [
             { name: "MongoDB", level: 88, color: "bg-green-600" },
-            { name: "MongoDb", level: 85, color: "bg-blue-700" },
+            { name: "CouchDB", level: 85, color: "bg-blue-700" },
             { name: "MySQL", level: 82, color: "bg-orange-400" },
-            { name: "Redis", level: 80, color: "bg-red-500" },
+            { name: "PouchDB", level: 80, color: "bg-red-500" },
             { name: "Server SQL Mangement", level: 72, color: "bg-yellow-600" }
         ],
     },
@@ -68,11 +68,8 @@ export const SKILLS_CATEGORY = [
         icon: Cloud,
         description: "Deploying and scaling applications",
         skills: [
-            { name: "Docker", level: 82, color: "bg-blue-600" },
-            { name: "AWS", level: 70, color: "bg-orange-600" },
             { name: "Vercel", level: 90, color: "bg-gray-900" },
-            { name: "Git", level: 95, color: "bg-orange-500" },
-            { name: "CI/CD", level: 72, color: "bg-purple-600" }
+            { name: "Git", level: 95, color: "bg-orange-500" }
         ],
     },
 ];
@@ -84,12 +81,11 @@ export const TECH_STACK = [
     "PHP",
     "Webpack",
     "Vite",
-    "Jest",
     "WordPres",
     "Figma",
     "Adobe XD",
-    "Notion",
-    "Slack"
+    "C++",
+    "Python"
 ];
 
 export const STATS = [
@@ -247,7 +243,7 @@ export const PASSIONS = [
     },
     {
         icon: BookOpen,
-        title: "Continuous Learning",
+        title: "Continue Learning",
         description: "Always exploring new technologies and best practices"
     },
 ];
