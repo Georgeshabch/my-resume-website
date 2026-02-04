@@ -30,7 +30,7 @@ function Navbar() {
           whileHover={{ scale: 1.05 }}
         >
           <Code2 size={24} className="text-blue-500" />{" "}
-          <span className="text-lg ml-1">Time to Program</span>
+          <span className="text-lg ml-1">George Habchi</span>
         </motion.div>
 
         {/* Desktop Navigation */}
