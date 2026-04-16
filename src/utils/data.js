@@ -197,7 +197,7 @@ export const JOURNEY_STEPS = [
         title: "First Internship",
         company: "Butec",
         description:
-            "I worked as a front-end developer during Interships for 5 months. I also upskilled to the full stack.",
+            "I worked as a front-end developer during Interships for 3 months. I also upskilled to the full stack.",
         icon: Briefcase,
         color: "bg-green-500"
     },
@@ -224,7 +224,7 @@ export const JOURNEY_STEPS = [
         title: "Full Stack Developer",
         company: "Murex",
         description:
-            "Currently building innovative solution and exploring new technology like AI integration and advacned animayions",
+            "I developed cross-platform desktop application using Electron.js, implementing offline-first data storage and synchronization with PouchDB.",
         icon: Rocket,
         color: "bg-green-500"
     }
