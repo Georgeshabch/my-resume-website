@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { FiGithub } from "react-icons/fi";
 
-function ProjectCard({ project, index, isDarkMode }) {
+function ProjectCard({ project, isDarkMode }) {
   const cardVariants = {
     hidden: { y: 20, opacity: 0 },
     visible: {
@@ -14,6 +14,8 @@ function ProjectCard({ project, index, isDarkMode }) {
       },
     },
   };
+
+  const MotionDev = motion.div;
 
   return (
     <motion.div

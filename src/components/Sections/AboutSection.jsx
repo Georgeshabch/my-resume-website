@@ -15,6 +15,8 @@ function AboutSection() {
     margin: "-50px",
   });
 
+  const MotionDev = motion.dev;
+
   const { scrollYProgress } = useScroll({
     target: sectionRef,
     offset: ["start end", "end start"],
@@ -136,7 +138,7 @@ function AboutSection() {
             <motion.div variants={itemVariants} className="space-y-4">
               <h3 className="text-xl font-medium mb-6">What I Love Building</h3>
               <div className="grid gap-4">
-                {PASSIONS.map((passion, index) => (
+                {PASSIONS.map((passion) => (
                   <motion.div
                     key={passion.title}
                     variants={itemVariants}

@@ -2,6 +2,10 @@ import { motion, AnimatePresence } from "framer-motion";
 import { CheckCircle, X, Sparkle } from "lucide-react";
 
 function SuccessModel({ showSuccess, setShowSuccess, isDarkMode }) {
+
+  const Motion = motion.div;
+
+
   return (
     <AnimatePresence>
       {showSuccess && (

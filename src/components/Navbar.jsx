@@ -7,6 +7,8 @@ function Navbar() {
   const { isDarkMode, toggleDarkMode } = useTheme();
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
+  const MotionNav = motion.nav;
+
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
     if (element) {
@@ -18,13 +20,16 @@ function Navbar() {
   return (
     <motion.nav
       style={{ opacity: 1 }}
-      className={`fixed top-0 w-full z-50 px-6 py-4 ${
-        isDarkMode ? "bg-gray-950/80 text-white" : "bg-gray-50/80"
-      } backdrop-blur-md border-b ${
-        isDarkMode ? "border-gray-800" : "border-gray-200"
+      className={`fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-1.5rem)] max-w-7xl px-4 md:px-6 py-3 shadow-lg backdrop-blur-md border
+        transition-[border-radius] duration-300 ${
+          isMenuOpen ? "rounded-3xl" : "rounded-full"
+        } ${
+        isDarkMode
+          ? "bg-gray-950/10 text-white border-gray-700/80"
+          : "bg-white/10 text-gray-900 border-gray-200/80"
       }`}
     >
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
+      <div className="flex items-center justify-between">
         <motion.div
           className="flex items-center space-x-2"
           whileHover={{ scale: 1.05 }}
@@ -99,19 +104,21 @@ function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className={`md:hidden mt-4 p-4 rounded-lg ${
-              isDarkMode ? "bg-gray-900" : "bg-white"
-            } border ${isDarkMode ? "border-gray-800" : "border-gray-200"}`}
+            className={`md:hidden mt-3 p-2 shadow-md border ${
+              isDarkMode
+                ? "bg-gray-900/95 border-gray-700"
+                : "bg-white/95 border-gray-200"
+            }`}
           >
             {["Home", "Skills", "Work", "About", "Contact"].map((item) => (
               <motion.button
                 key={item}
                 whileHover={{ x: 5 }}
                 onClick={() => scrollToSection(item.toLowerCase())}
-                className={`block w-full text-left py-2 text-sm uppercase tracking-wider transition-colors ${
+                className={`block w-full text-left px-4 py-3 text-sm uppercase tracking-wider transition-colors ${
                   isDarkMode
-                    ? "text-gray-400 hover:text-white"
-                    : "text-gray-600 hover:text-gray-900"
+                    ? "text-gray-300 hover:text-white hover:bg-gray-800"
+                    : "text-gray-700 hover:text-gray-900 hover:bg-gray-100"
                 }`}
               >
                 {item}

@@ -10,6 +10,8 @@ function ProjectsSection() {
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef, { once: true, margin: "-100px" });
 
+  const MotionDev = motion.div;
+
   return (
     <section
       id="work"

@@ -1,4 +1,4 @@
-import { motion, useInView, useScroll, useTransform } from "framer-motion";
+import { motion , useInView, useScroll, useTransform } from "framer-motion";
 import { useState, useRef } from "react";
 import { Send } from "lucide-react";
 import { useTheme } from "../../context/ThemeContext";
@@ -34,6 +34,8 @@ function ContactSection() {
       [key]: value,
     });
   };
+
+  const MotionDev = motion.div;
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -197,7 +199,7 @@ function ContactSection() {
             <motion.div variants={itemVariants}>
               <h3 className="text-2xl font-medium mb-6">Contact Information</h3>
               <div className="space-y-4">
-                {CONTACT_INFO.map((info, index) => (
+                {CONTACT_INFO.map((info) => (
                   <motion.div
                     key={info.label}
                     variants={itemVariants}

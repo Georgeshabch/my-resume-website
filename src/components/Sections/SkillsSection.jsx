@@ -14,6 +14,8 @@ function SkillsSection() {
     offset: ["start end", "end start"],
   });
 
+  const MotionDev = motion.div;
+
   const y = useTransform(scrollYProgress, [0, 1], [100, -100]);
 
   const skillBarVariants = {
@@ -93,7 +95,7 @@ function SkillsSection() {
           variants={containerVariants}
           className="grid md:grid-cols-2 gap-8 lg:gap-12"
         >
-          {SKILLS_CATEGORY.map((category, categoryIndex) => (
+          {SKILLS_CATEGORY.map((category) => (
             <motion.div
               key={category.title}
               variants={itemVariants}
@@ -126,7 +128,7 @@ function SkillsSection() {
 
               {/* Skills List */}
               <div className="space-y-4">
-                {category.skills.map((skill, skillIndex) => (
+                {category.skills.map((skill) => (
                   <div key={skill.name} className="group">
                     <div className="flex justify-between items-center mb-2">
                       <span className="text-sm font-medium">{skill.name}</span>
@@ -176,7 +178,7 @@ function SkillsSection() {
             variants={itemVariants}
             className="flex flex-wrap justify-center gap-3"
           >
-            {TECH_STACK.map((tech, index) => (
+            {TECH_STACK.map((tech) => (
               <motion.span
                 key={tech}
                 whileHover={{ y: -2, scale: 1.05 }}
@@ -199,7 +201,7 @@ function SkillsSection() {
           variants={containerVariants}
           className="mt-20  grid grid-cols-2 md:grid-cols-4 gap-8"
         >
-          {STATS.map((stat, index) => (
+          {STATS.map((stat) => (
             <motion.div
               key={stat.label}
               variants={itemVariants}

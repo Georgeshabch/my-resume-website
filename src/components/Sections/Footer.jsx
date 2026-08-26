@@ -1,4 +1,4 @@
-import { motion, useInView, useScroll, useTransform } from "framer-motion";
+import { motion , useInView, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import { Mail, Heart, Code2, ArrowUp } from "lucide-react";
 import { useTheme } from "../../context/ThemeContext";
@@ -9,6 +9,8 @@ function Footer() {
   const { isDarkMode } = useTheme();
   const footerRef = useRef(null);
   const isInView = useInView(footerRef, { once: false, margin: "-50px" });
+
+  const MotionDev = motion.div;
 
   const { scrollY } = useScroll();
 

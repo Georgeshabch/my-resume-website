@@ -9,6 +9,8 @@ import { containerVariants, itemVariants } from "../../utils/helper";
 function HeroSection() {
   const { isDarkMode } = useTheme();
 
+  const MotionSec = motion.section;
+
   const { scrollY } = useScroll();
   const heroY = useTransform(scrollY, [0, 500], [0, -100]);
 
